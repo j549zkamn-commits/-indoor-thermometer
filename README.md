@@ -24,6 +24,8 @@ Python
 
 # 3. 画面
 
+実際のWeb監視画面
+
 <img width="1279" height="894" alt="スクリーンショット 2026-12-19 174924" src="https://github.com/user-attachments/assets/0d76ae5e-c44f-4491-85ee-e14e1a644e33" />
 
 
